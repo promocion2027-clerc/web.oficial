@@ -34,6 +34,9 @@ claro y fácil de navegar.
   actualiza cada segundo.
 - **Gráfico de 5.º de secundaria:** ilustración vectorial con los colores de la
   promoción y efectos que respetan la preferencia de movimiento reducido.
+- **Estilo visual:** superficies translúcidas con desenfoque y reflejos suaves,
+  bordes redondeados y acentos de luz inspirados en Material You y el cristal
+  líquido, conservando la paleta original de CLERC.
 - **Emblema de la promoción:** muestra el logo con la pantera y detalles
   dorados.
 - **Identidad institucional:** presenta el escudo de la institución.
@@ -56,6 +59,11 @@ La paleta sigue los colores solicitados para el sitio:
 
 El contraste oscuro con acentos cálidos busca que los títulos, emblemas y
 enlaces importantes destaquen sin recargar la página.
+
+El diseño combina superficies oscuras y tonales, esquinas amplias y capas de
+cristal translúcido con desenfoque, brillo y elevación sutil. Los efectos
+animados son decorativos y respetan la preferencia del sistema por reducir el
+movimiento; no requieren librerías externas.
 
 ## Estructura del repositorio
 
@@ -123,3 +131,7 @@ Al editar la página, conserva su diseño adaptable, los enlaces accesibles por
 teclado y los textos alternativos de las imágenes. Verifica los enlaces
 externos y el contenido antes de subir cambios. No guardes contraseñas,
 tokens ni otros datos privados en este repositorio.
+
+Cada vez que se añada una función, sección, recurso o cambio visual al
+repositorio, actualiza este README en el mismo cambio para que la documentación
+describa el contenido y los archivos vigentes.
