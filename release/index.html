@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100f">
+  <meta name="description" content="Galería visual y calendario escolar de la promoción CLERC 2027.">
+  <title>CLERC Recuerdos — Promoción 2027</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="../index.html" aria-label="Volver al sitio oficial de CLERC">
+        <img src="../assets/images/logo-negro.jpeg" alt="" width="42" height="42">
+        <span>CLERC <small>RECUERDOS</small></span>
+      </a>
+      <nav aria-label="Navegación de la aplicación">
+        <a href="#galeria">Galería</a>
+        <a href="#calendario">Calendario</a>
+        <a class="home-link" href="../index.html">Sitio oficial</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Promoción escolar · 2027</p>
+          <h1 id="page-title">Lo que vivimos<br><span>nos une.</span></h1>
+          <p class="hero-description">
+            Un espacio para recorrer la identidad de CLERC y tener a la vista
+            las fechas importantes de nuestro último año escolar.
+          </p>
+          <a class="primary-link" href="#galeria">Explorar la galería <span aria-hidden="true">↓</span></a>
+        </div>
+        <aside class="hero-card" aria-label="CLERC promoción 2027">
+          <span class="hero-orbit" aria-hidden="true"></span>
+          <p class="hero-card-label">Una generación</p>
+          <strong>CLERC<br><span>2027</span></strong>
+          <p>Un álbum que crece con recuerdos aprobados por la promoción.</p>
+        </aside>
+      </section>
+
+      <section class="content-section" id="galeria" aria-labelledby="gallery-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Momentos y emblemas</p>
+            <h2 id="gallery-title">Galería de la promoción</h2>
+            <p class="section-description">
+              La galería inicial reúne recursos visuales oficiales. Se podrán
+              agregar fotos de actividades cuando estén autorizadas.
+            </p>
+          </div>
+          <div class="filter-list" role="group" aria-label="Filtrar galería">
+            <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">Todo</button>
+            <button type="button" class="filter-chip" data-filter="promotion" aria-pressed="false">Promoción</button>
+            <button type="button" class="filter-chip" data-filter="school" aria-pressed="false">Institución</button>
+            <button type="button" class="filter-chip" data-filter="grade" aria-pressed="false">5.º</button>
+          </div>
+        </div>
+        <div class="gallery-grid" id="gallery-grid" aria-live="polite"></div>
+        <noscript>
+          <p class="notice">Activa JavaScript para explorar la galería y el calendario.</p>
+        </noscript>
+      </section>
+
+      <section class="content-section calendar-section" id="calendario" aria-labelledby="calendar-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Fechas importantes</p>
+            <h2 id="calendar-title">Calendario escolar</h2>
+            <p class="section-description">
+              Consulta las fechas confirmadas para el año escolar de la promoción.
+            </p>
+          </div>
+        </div>
+        <div class="calendar-layout">
+          <div class="calendar-card">
+            <div class="calendar-toolbar">
+              <button type="button" class="month-button" id="previous-month" aria-label="Mes anterior">‹</button>
+              <h3 id="month-title" aria-live="polite"></h3>
+              <button type="button" class="month-button" id="next-month" aria-label="Mes siguiente">›</button>
+            </div>
+            <div class="weekdays" aria-hidden="true">
+              <span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span>
+              <span>Vie</span><span>Sáb</span><span>Dom</span>
+            </div>
+            <div class="calendar-days" id="calendar-days" aria-label="Días del mes"></div>
+            <p class="calendar-key"><span aria-hidden="true"></span> Fecha con actividad</p>
+          </div>
+          <aside class="event-card" aria-labelledby="selected-event-title">
+            <p class="eyebrow">Detalle de fecha</p>
+            <h3 id="selected-event-title">Selecciona un día</h3>
+            <p id="selected-event-description" role="status" aria-live="polite">
+              El calendario muestra únicamente fechas confirmadas.
+            </p>
+            <div class="upcoming-events">
+              <h4>Fechas confirmadas</h4>
+              <button type="button" class="event-link" data-event-date="2027-03-08">
+                <span>08 MAR</span>
+                <strong>Inicio de clases</strong>
+              </button>
+              <button type="button" class="event-link" data-event-date="2027-12-17">
+                <span>17 DIC</span>
+                <strong>Fin de clases</strong>
+              </button>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <span>CLERC Recuerdos · Promoción 2027</span>
+      <a href="../index.html">Volver al sitio oficial</a>
+    </footer>
+  </div>
+</body>
+</html>
