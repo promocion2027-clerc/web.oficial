@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2d">
+  <meta name="description" content="Sitio oficial de CLERC. Conoce el proyecto y sigue sus novedades.">
+  <title>CLERC — Web oficial</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #f5f7fb;
+      background: #101b2d;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      --muted: #a7b3c7;
+      --accent: #80f0ce;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 75% 15%, rgb(47 108 115 / 27%), transparent 38rem),
+        #101b2d;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .page {
+      display: flex;
+      min-height: 100vh;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 48px));
+      margin-inline: auto;
+    }
+
+    header {
+      display: flex;
+      min-height: 88px;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgb(255 255 255 / 9%);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1rem;
+      font-weight: 750;
+      letter-spacing: .16em;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 36px;
+      height: 36px;
+      place-items: center;
+      border: 1px solid rgb(128 240 206 / 45%);
+      border-radius: 12px;
+      color: var(--accent);
+      font-size: .85rem;
+      letter-spacing: 0;
+    }
+
+    nav a {
+      color: var(--muted);
+      font-size: .9rem;
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+
+    nav a:hover,
+    nav a:focus-visible {
+      color: var(--accent);
+    }
+
+    main {
+      display: grid;
+      flex: 1;
+      align-items: center;
+      padding-block: 72px;
+    }
+
+    .hero {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(250px, .7fr);
+      align-items: center;
+      gap: 60px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 22px;
+      color: var(--accent);
+      font-size: .76rem;
+      font-weight: 700;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 22px;
+      height: 1px;
+      background: currentColor;
+      content: "";
+    }
+
+    h1 {
+      max-width: 720px;
+      margin: 0;
+      font-size: clamp(3.2rem, 8vw, 6.5rem);
+      font-weight: 680;
+      letter-spacing: -.075em;
+      line-height: .98;
+    }
+
+    h1 span {
+      color: var(--accent);
+    }
+
+    .intro {
+      max-width: 540px;
+      margin: 26px 0 0;
+      color: var(--muted);
+      font-size: clamp(1rem, 2vw, 1.15rem);
+      line-height: 1.75;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 34px;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      padding: 0 19px;
+      border: 1px solid rgb(255 255 255 / 18%);
+      border-radius: 8px;
+      font-size: .9rem;
+      font-weight: 650;
+      text-decoration: none;
+      transition: transform .2s ease, background .2s ease, border-color .2s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+    }
+
+    .button-primary {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: #10251f;
+    }
+
+    .button-primary:hover {
+      background: #a0f7dc;
+    }
+
+    .button-secondary:hover {
+      border-color: rgb(255 255 255 / 45%);
+      background: rgb(255 255 255 / 5%);
+    }
+
+    .visual {
+      position: relative;
+      display: grid;
+      min-height: 330px;
+      place-items: center;
+    }
+
+    .orbit {
+      position: absolute;
+      width: min(100%, 340px);
+      aspect-ratio: 1;
+      border: 1px solid rgb(128 240 206 / 18%);
+      border-radius: 50%;
+      transform: rotate(-24deg) scaleY(.66);
+    }
+
+    .orbit::before,
+    .orbit::after {
+      position: absolute;
+      inset: 12%;
+      border: 1px solid rgb(128 240 206 / 15%);
+      border-radius: 50%;
+      content: "";
+    }
+
+    .orbit::after {
+      inset: 25%;
+    }
+
+    .orb {
+      position: absolute;
+      top: 20%;
+      right: 17%;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 24px rgb(128 240 206 / 85%);
+    }
+
+    .monogram {
+      display: grid;
+      width: 150px;
+      height: 150px;
+      place-items: center;
+      border: 1px solid rgb(128 240 206 / 40%);
+      border-radius: 36px;
+      background: linear-gradient(145deg, rgb(128 240 206 / 15%), rgb(128 240 206 / 3%));
+      box-shadow: 0 28px 90px rgb(0 0 0 / 25%), inset 0 1px rgb(255 255 255 / 10%);
+      color: var(--accent);
+      font-size: 3.4rem;
+      font-weight: 720;
+      letter-spacing: -.09em;
+      transform: rotate(-8deg);
+    }
+
+    footer {
+      display: flex;
+      min-height: 76px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      border-top: 1px solid rgb(255 255 255 / 9%);
+      color: var(--muted);
+      font-size: .82rem;
+    }
+
+    .about {
+      padding-block: 34px 46px;
+      border-top: 1px solid rgb(255 255 255 / 9%);
+    }
+
+    .about h2 {
+      margin: 0;
+      font-size: 1.25rem;
+      letter-spacing: -.025em;
+    }
+
+    .about p {
+      max-width: 620px;
+      margin: 10px 0 0;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    footer p {
+      margin: 0;
+    }
+
+    footer a {
+      text-decoration-color: rgb(167 179 199 / 40%);
+      text-underline-offset: 4px;
+    }
+
+    footer a:hover {
+      color: var(--accent);
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 720px) {
+      .wrap {
+        width: min(100% - 36px, 560px);
+      }
+
+      header {
+        min-height: 72px;
+      }
+
+      main {
+        padding-block: 56px 36px;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .visual {
+        min-height: 230px;
+      }
+
+      .monogram {
+        width: 112px;
+        height: 112px;
+        border-radius: 28px;
+        font-size: 2.6rem;
+      }
+
+      .orbit {
+        width: 250px;
+      }
+
+      footer {
+        min-height: 72px;
+      }
+
+      .about {
+        padding-block: 28px 36px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="wrap">
+      <a class="brand" href="#inicio" aria-label="CLERC, inicio">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span>CLERC</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="https://github.com/promocion2027-clerc/web.oficial">Repositorio</a>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <section class="hero wrap" aria-labelledby="titulo">
+        <div>
+          <p class="eyebrow">Web oficial</p>
+          <h1 id="titulo">Hola, somos <span>CLERC.</span></h1>
+          <p class="intro">
+            Este es nuestro espacio en línea. Aquí podrás conocer el proyecto,
+            encontrar información y seguir las novedades.
+          </p>
+          <div class="actions">
+            <a class="button button-primary" href="https://github.com/promocion2027-clerc/web.oficial">
+              Visita el repositorio
+            </a>
+            <a class="button button-secondary" href="#acerca">Conoce este sitio</a>
+          </div>
+        </div>
+        <div class="visual" aria-hidden="true">
+          <div class="orbit"><span class="orb"></span></div>
+          <div class="monogram">C.</div>
+        </div>
+      </section>
+    </main>
+
+    <section class="about wrap" id="acerca" aria-labelledby="acerca-titulo">
+      <h2 id="acerca-titulo">Un punto de partida.</h2>
+      <p>
+        Esta primera versión presenta a CLERC y conecta con su repositorio.
+        Aquí se podrá añadir información específica del proyecto y sus novedades.
+      </p>
+    </section>
+
+    <footer class="wrap">
+      <p>© <span id="year">2026</span> CLERC</p>
+      <a href="https://github.com/promocion2027-clerc/web.oficial">Hecho con GitHub</a>
+    </footer>
+  </div>
+</body>
+</html>
