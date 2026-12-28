@@ -62,6 +62,7 @@ enlaces importantes destaquen sin recargar la página.
 │       └── pages.yml
 └── assets/
     └── images/
+        ├── .gitkeep
         ├── cuenta-tiktok.webp
         ├── logo-blanco.jpeg
         ├── logo-ilustrativo.webp
