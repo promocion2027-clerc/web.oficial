@@ -5,8 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#11100f">
   <meta name="description" content="Galería visual y calendario escolar de la promoción CLERC 2027.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <title>CLERC Recuerdos — Promoción 2027</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="stylesheet" href="styles.css">
+  <script src="pwa.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -20,6 +26,7 @@
         <a href="#galeria">Galería</a>
         <a href="#calendario">Calendario</a>
         <a class="home-link" href="../index.html">Sitio oficial</a>
+        <button class="install-button" id="install-button" type="button">Instalar app</button>
       </nav>
     </header>
 
@@ -112,9 +119,17 @@
     </main>
 
     <footer class="app-footer">
-      <span>CLERC Recuerdos · Promoción 2027</span>
+      <span>CLERC Recuerdos · Promoción 2027 · v1.1.0</span>
       <a href="../index.html">Volver al sitio oficial</a>
     </footer>
   </div>
+  <dialog class="install-dialog" id="install-help" aria-labelledby="install-title">
+    <h2 id="install-title">Instalar CLERC Recuerdos</h2>
+    <p>En Android, abre el menú de Chrome y elige «Instalar aplicación» o «Añadir a pantalla de inicio».</p>
+    <p>En iPhone o iPad, abre esta página en Safari, toca «Compartir» y elige «Añadir a pantalla de inicio».</p>
+    <p>En una computadora, busca el icono de instalación en la barra de direcciones del navegador.</p>
+    <button class="install-button" id="close-install-help" type="button">Entendido</button>
+  </dialog>
+  <p class="visually-hidden" id="pwa-status" role="status" aria-live="polite"></p>
 </body>
 </html>

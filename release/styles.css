@@ -109,6 +109,55 @@ button {
   color: #f6f3eb;
 }
 
+.install-button {
+  min-height: 40px;
+  padding: 8px 14px;
+  border: 1px solid rgb(243 198 78 / 55%);
+  border-radius: 999px;
+  background: rgb(243 198 78 / 10%);
+  color: var(--accent);
+  font-size: .86rem;
+  font-weight: 750;
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+
+.install-button:hover,
+.install-button:focus-visible {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #17130b;
+}
+
+.install-dialog {
+  width: min(440px, calc(100vw - 32px));
+  padding: 25px;
+  border: 1px solid rgb(243 198 78 / 38%);
+  border-radius: 22px;
+  background: #1b1916;
+  color: #f6f3eb;
+  box-shadow: 0 24px 80px rgb(0 0 0 / 55%);
+}
+
+.install-dialog::backdrop {
+  background: rgb(0 0 0 / 72%);
+  backdrop-filter: blur(7px);
+}
+
+.install-dialog p {
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
 .hero {
   position: relative;
   display: grid;
@@ -640,7 +689,9 @@ button {
   }
 
   .topbar {
+    flex-wrap: wrap;
     min-height: 70px;
+    padding-block: 10px;
   }
 
   .brand {
@@ -654,7 +705,9 @@ button {
   }
 
   .topbar nav {
+    width: 100%;
     gap: 2px;
+    justify-content: space-between;
   }
 
   .topbar nav a {
@@ -664,6 +717,12 @@ button {
 
   .topbar nav a:first-child {
     display: none;
+  }
+
+  .topbar nav .install-button {
+    min-height: 34px;
+    padding: 7px 9px;
+    font-size: .7rem;
   }
 
   .hero {
