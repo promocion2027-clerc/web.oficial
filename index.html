@@ -70,14 +70,12 @@
     }
 
     .brand-mark {
-      display: grid;
-      width: 36px;
-      height: 36px;
-      place-items: center;
+      display: block;
+      width: 44px;
+      height: 44px;
       border: 1px solid rgb(243 198 78 / 48%);
-      border-radius: 12px;
-      color: var(--yellow);
-      font-size: .85rem;
+      border-radius: 10px;
+      object-fit: cover;
       letter-spacing: 0;
     }
 
@@ -195,53 +193,10 @@
       place-items: center;
     }
 
-    .orbit {
-      position: absolute;
-      width: min(100%, 340px);
-      aspect-ratio: 1;
-      border: 1px solid rgb(215 169 40 / 25%);
-      border-radius: 50%;
-      transform: rotate(-24deg) scaleY(.66);
-    }
-
-    .orbit::before,
-    .orbit::after {
-      position: absolute;
-      inset: 12%;
-      border: 1px solid rgb(215 169 40 / 20%);
-      border-radius: 50%;
-      content: "";
-    }
-
-    .orbit::after {
-      inset: 25%;
-    }
-
-    .orb {
-      position: absolute;
-      top: 20%;
-      right: 17%;
-      width: 13px;
-      height: 13px;
-      border-radius: 50%;
-      background: var(--orange);
-      box-shadow: 0 0 24px rgb(239 127 45 / 70%);
-    }
-
-    .monogram {
-      display: grid;
-      width: 150px;
-      height: 150px;
-      place-items: center;
-      border: 1px solid rgb(243 198 78 / 42%);
-      border-radius: 36px;
-      background: linear-gradient(145deg, rgb(243 198 78 / 16%), rgb(215 169 40 / 4%));
-      box-shadow: 0 28px 90px rgb(0 0 0 / 25%), inset 0 1px rgb(255 255 255 / 10%);
-      color: var(--accent);
-      font-size: 3.4rem;
-      font-weight: 720;
-      letter-spacing: -.09em;
-      transform: rotate(-8deg);
+    .promo-art {
+      width: min(100%, 360px);
+      height: auto;
+      filter: drop-shadow(0 24px 48px rgb(0 0 0 / 38%));
     }
 
     footer {
@@ -256,7 +211,7 @@
     }
 
     .about {
-      padding-block: 34px 46px;
+      padding-block: 40px 56px;
       border-top: 1px solid rgb(255 255 255 / 9%);
     }
 
@@ -271,6 +226,59 @@
       margin: 10px 0 0;
       color: var(--muted);
       line-height: 1.7;
+    }
+
+    .identity-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .identity-card {
+      padding: 18px;
+      border: 1px solid rgb(215 169 40 / 23%);
+      border-radius: 14px;
+      background: rgb(255 255 255 / 3%);
+    }
+
+    .image-frame {
+      display: grid;
+      min-height: 190px;
+      place-items: center;
+      overflow: hidden;
+      padding: 12px;
+      border-radius: 10px;
+      background: #fff;
+    }
+
+    .image-frame img {
+      display: block;
+      max-width: 100%;
+      max-height: 166px;
+      object-fit: contain;
+    }
+
+    .identity-card h3 {
+      margin: 18px 0 0;
+      font-size: 1rem;
+    }
+
+    .identity-card p {
+      margin-top: 6px;
+      font-size: .9rem;
+    }
+
+    .tiktok-link {
+      display: grid;
+      width: fit-content;
+      margin-inline: auto;
+      border-radius: 10px;
+    }
+
+    .tiktok-link img {
+      width: auto;
+      height: 166px;
     }
 
     footer p {
@@ -313,15 +321,8 @@
         min-height: 230px;
       }
 
-      .monogram {
-        width: 112px;
-        height: 112px;
-        border-radius: 28px;
-        font-size: 2.6rem;
-      }
-
-      .orbit {
-        width: 250px;
+      .promo-art {
+        width: min(100%, 270px);
       }
 
       footer {
@@ -330,6 +331,14 @@
 
       .about {
         padding-block: 28px 36px;
+      }
+
+      .identity-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .identity-card {
+        padding: 16px;
       }
     }
 
@@ -347,7 +356,7 @@
   <div class="page">
     <header class="wrap">
       <a class="brand" href="#inicio" aria-label="CLERC, inicio">
-        <span class="brand-mark" aria-hidden="true">C</span>
+        <img class="brand-mark" src="assets/images/logo-negro.jpeg" alt="">
         <span>CLERC</span>
       </a>
       <nav aria-label="Navegación principal">
@@ -372,8 +381,7 @@
           </div>
         </div>
         <div class="visual" aria-hidden="true">
-          <div class="orbit"><span class="orb"></span></div>
-          <div class="monogram">C.</div>
+          <img class="promo-art" src="assets/images/promocion-2027.svg" alt="">
         </div>
       </section>
     </main>
@@ -384,6 +392,29 @@
         Un espacio para compartir los recuerdos, las actividades y las novedades
         de nuestra generación CLERC 2027.
       </p>
+      <div class="identity-grid">
+        <article class="identity-card">
+          <div class="image-frame">
+            <img src="assets/images/logo-ilustrativo.webp" alt="Logotipo de CLERC con una pantera y detalles dorados" width="149" height="100">
+          </div>
+          <h3>Emblema de la promoción</h3>
+          <p>La pantera y los tonos dorados representan la identidad de CLERC.</p>
+        </article>
+        <article class="identity-card">
+          <div class="image-frame">
+            <img src="assets/images/logo-institucional.webp" alt="Escudo institucional de la I.E. Túpac Amaru, Cusco" width="251" height="300">
+          </div>
+          <h3>Nuestra institución</h3>
+          <p>La comunidad escolar donde compartimos esta etapa.</p>
+        </article>
+        <article class="identity-card">
+          <a class="image-frame tiktok-link" href="https://www.tiktok.com/@clerc4toa" aria-label="Abrir la cuenta de TikTok de CLERC">
+            <img src="assets/images/cuenta-tiktok.webp" alt="Código QR de TikTok para @clerc4toa" width="250" height="300">
+          </a>
+          <h3>Síguenos en TikTok</h3>
+          <p><a href="https://www.tiktok.com/@clerc4toa">@clerc4toa</a></p>
+        </article>
+      </div>
     </section>
 
     <footer class="wrap">
