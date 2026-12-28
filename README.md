@@ -38,7 +38,9 @@ claro y fácil de navegar.
   bordes redondeados y acentos de luz inspirados en Material You y el cristal
   líquido, conservando la paleta original de CLERC.
 - **CLERC Recuerdos:** aplicación independiente con galería filtrable de
-  gráficos oficiales y calendario de fechas escolares confirmadas.
+  gráficos oficiales y calendario de fechas escolares confirmadas. También se
+  puede instalar como aplicación web progresiva (PWA) en Android y escritorio,
+  con recursos disponibles sin conexión después de la primera carga.
 - **Emblema de la promoción:** muestra el logo con la pantera y detalles
   dorados.
 - **Identidad institucional:** presenta el escudo de la institución.
@@ -91,6 +93,12 @@ movimiento; no requieren librerías externas.
     ├── index.html
     ├── styles.css
     ├── app.js
+    ├── pwa.js
+    ├── manifest.webmanifest
+    ├── sw.js
+    ├── icons/
+    │   ├── icon-192.png
+    │   └── icon-512.png
     └── README.md
 ```
 
@@ -112,6 +120,20 @@ La app es estática y no recibe fotos ni datos personales de visitantes. Para
 añadir contenido, revisa `release/README.md`: allí se explica cómo incorporar
 imágenes autorizadas y fechas confirmadas. Las versiones listas para descargar
 se publican en la [sección Releases de GitHub](https://github.com/promocion2027-clerc/web.oficial/releases).
+
+### Instalar CLERC Recuerdos
+
+Abre la [aplicación](https://promocion2027-clerc.github.io/web.oficial/release/)
+en Chrome para Android y pulsa **Instalar app**; también puedes usar el menú del
+navegador y elegir **Instalar aplicación** o **Añadir a pantalla de inicio**.
+En computadoras compatibles, utiliza el icono de instalación de la barra de
+direcciones. En iPhone y iPad, abre el enlace en Safari y usa **Compartir →
+Añadir a pantalla de inicio**.
+
+La PWA guarda en caché la interfaz y los gráficos oficiales para poder abrirlos
+sin conexión después de visitar la aplicación una vez. No almacena los cambios
+de visitantes ni solicita permisos de publicación. La versión actual y sus
+paquetes se anuncian en Releases.
 
 ## Cómo actualizar las imágenes
 
