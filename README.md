@@ -28,6 +28,12 @@ claro y fácil de navegar.
 ## Qué encontrarás en la página
 
 - **Presentación:** identifica a CLERC como la promoción escolar de 2027.
+- **Temporizador en tiempo real:** antes de iniciar las clases, cuenta hasta el
+  lunes 8 de marzo de 2027; durante el año escolar, muestra el tiempo restante
+  hasta el viernes 17 de diciembre de 2027. Usa la hora de Perú (UTC−5) y se
+  actualiza cada segundo.
+- **Gráfico de 5.º de secundaria:** ilustración vectorial con los colores de la
+  promoción y efectos que respetan la preferencia de movimiento reducido.
 - **Emblema de la promoción:** muestra el logo con la pantera y detalles
   dorados.
 - **Identidad institucional:** presenta el escudo de la institución.
@@ -69,13 +75,15 @@ enlaces importantes destaquen sin recargar la página.
         ├── logo-institucional.especial.webp
         ├── logo-institucional.webp
         ├── logo-negro.jpeg
-        └── promocion-2027.svg
+        ├── promocion-2027.svg
+        └── quinto-secundaria.svg
 ```
 
 `index.html` contiene la estructura, los estilos y el contenido de la página.
 Los archivos de `assets/images/` son los recursos visuales utilizados o
-disponibles para futuras actualizaciones. Las variantes de logo que no se
-muestran actualmente se conservan para poder elegirlas si el diseño cambia.
+disponibles para futuras actualizaciones. `quinto-secundaria.svg` es el gráfico
+vectorial de la promoción. Las variantes de logo que no se muestran actualmente
+se conservan para poder elegirlas si el diseño cambia.
 
 ## Cómo actualizar las imágenes
 

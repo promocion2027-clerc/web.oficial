@@ -199,6 +199,176 @@
       filter: drop-shadow(0 24px 48px rgb(0 0 0 / 38%));
     }
 
+    .milestones {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(280px, .75fr);
+      align-items: stretch;
+      gap: 20px;
+      padding-block: 0 52px;
+    }
+
+    .countdown-panel,
+    .grade-card {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgb(215 169 40 / 35%);
+      border-radius: 18px;
+      background: linear-gradient(145deg, rgb(255 255 255 / 5%), rgb(255 255 255 / 1%));
+      box-shadow: 0 18px 48px rgb(0 0 0 / 22%);
+    }
+
+    .countdown-panel {
+      padding: clamp(22px, 3vw, 34px);
+    }
+
+    .countdown-panel::after {
+      position: absolute;
+      right: -100px;
+      bottom: -130px;
+      width: 280px;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgb(215 169 40 / 13%), transparent 68%);
+      content: "";
+      pointer-events: none;
+    }
+
+    .countdown-title {
+      max-width: 540px;
+      margin: 0;
+      font-size: clamp(1.65rem, 3.2vw, 2.45rem);
+      letter-spacing: -.045em;
+      line-height: 1.08;
+    }
+
+    .countdown-copy {
+      max-width: 520px;
+      margin: 12px 0 0;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .countdown-status {
+      position: relative;
+      z-index: 1;
+      min-height: 1.5em;
+      margin: 22px 0 0;
+      color: var(--yellow);
+      font-weight: 700;
+    }
+
+    .countdown-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .countdown-unit {
+      display: grid;
+      min-width: 0;
+      justify-items: center;
+      gap: 5px;
+      padding: 14px 8px 12px;
+      border: 1px solid rgb(243 198 78 / 22%);
+      border-radius: 11px;
+      background: rgb(0 0 0 / 24%);
+    }
+
+    .countdown-value {
+      color: #fff3c4;
+      font-size: clamp(1.55rem, 4vw, 2.6rem);
+      font-variant-numeric: tabular-nums;
+      font-weight: 800;
+      letter-spacing: -.06em;
+      line-height: 1;
+    }
+
+    .countdown-label {
+      color: var(--muted);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .school-dates {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: .82rem;
+    }
+
+    .school-dates strong {
+      color: #f6f3eb;
+      font-weight: 650;
+    }
+
+    .grade-card {
+      display: grid;
+      min-height: 320px;
+      align-content: center;
+      justify-items: center;
+      padding: 20px;
+      background:
+        radial-gradient(circle at 50% 43%, rgb(215 169 40 / 13%), transparent 58%),
+        #14120e;
+      text-align: center;
+    }
+
+    .grade-card::before {
+      position: absolute;
+      inset: 14px;
+      border: 1px dashed rgb(243 198 78 / 28%);
+      border-radius: 14px;
+      content: "";
+      pointer-events: none;
+      animation: grade-orbit 36s linear infinite;
+    }
+
+    .grade-art {
+      position: relative;
+      z-index: 1;
+      width: min(100%, 260px);
+      height: auto;
+      filter: drop-shadow(0 12px 30px rgb(243 198 78 / 16%));
+      animation: grade-float 5s ease-in-out infinite;
+    }
+
+    .grade-caption {
+      position: relative;
+      z-index: 1;
+      margin: -4px 0 0;
+      color: var(--accent);
+      font-size: .75rem;
+      font-weight: 750;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    @keyframes grade-orbit {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes grade-float {
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-7px);
+      }
+    }
+
     footer {
       display: flex;
       min-height: 76px;
@@ -325,6 +495,32 @@
         width: min(100%, 270px);
       }
 
+      .milestones {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding-bottom: 36px;
+      }
+
+      .grade-card {
+        min-height: 290px;
+      }
+
+      .grade-art {
+        width: min(100%, 230px);
+      }
+
+      .countdown-grid {
+        gap: 7px;
+      }
+
+      .countdown-unit {
+        padding-inline: 4px;
+      }
+
+      .countdown-label {
+        font-size: .6rem;
+      }
+
       footer {
         min-height: 72px;
       }
@@ -348,6 +544,11 @@
       *::after {
         scroll-behavior: auto !important;
         transition-duration: .01ms !important;
+      }
+
+      .grade-card::before,
+      .grade-art {
+        animation: none;
       }
     }
   </style>
@@ -386,6 +587,44 @@
       </section>
     </main>
 
+    <section class="milestones wrap" aria-label="Nuestra cuenta regresiva y grado">
+      <article class="countdown-panel" aria-labelledby="countdown-title">
+        <p class="eyebrow">Cuenta regresiva</p>
+        <h2 class="countdown-title" id="countdown-title">Nuestro último año de secundaria.</h2>
+        <p class="countdown-copy">Cada segundo nos acerca a la meta de la promoción CLERC 2027.</p>
+        <p class="countdown-status" id="countdown-status" role="status" aria-live="polite">
+          Preparando la cuenta regresiva…
+        </p>
+        <div class="countdown-grid" id="countdown" role="timer" aria-label="Tiempo restante" aria-live="off">
+          <div class="countdown-unit">
+            <span class="countdown-value" id="countdown-days">--</span>
+            <span class="countdown-label">Días</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" id="countdown-hours">--</span>
+            <span class="countdown-label">Horas</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" id="countdown-minutes">--</span>
+            <span class="countdown-label">Minutos</span>
+          </div>
+          <div class="countdown-unit">
+            <span class="countdown-value" id="countdown-seconds">--</span>
+            <span class="countdown-label">Segundos</span>
+          </div>
+        </div>
+        <p class="school-dates">
+          <span>Inicio: <strong>lunes 8 de marzo</strong></span>
+          <span>Final: <strong>viernes 17 de diciembre de 2027</strong></span>
+          <span>Hora local de Perú (UTC−5)</span>
+        </p>
+      </article>
+      <aside class="grade-card" aria-label="Estamos en quinto de secundaria">
+        <img class="grade-art" src="assets/images/quinto-secundaria.svg" alt="5.º de secundaria, promoción CLERC 2027" width="420" height="420">
+        <p class="grade-caption">Un último año para recordar</p>
+      </aside>
+    </section>
+
     <section class="about wrap" id="acerca" aria-labelledby="acerca-titulo">
       <h2 id="acerca-titulo">Nuestra promoción.</h2>
       <p>
@@ -422,5 +661,52 @@
       <a href="https://github.com/promocion2027-clerc/web.oficial">Hecho con GitHub</a>
     </footer>
   </div>
+  <script>
+    (function () {
+      const startTime = Date.UTC(2027, 2, 8, 5);
+      const endTime = Date.UTC(2027, 11, 18, 5);
+      const status = document.getElementById("countdown-status");
+      const countdown = document.getElementById("countdown");
+      const fields = {
+        days: document.getElementById("countdown-days"),
+        hours: document.getElementById("countdown-hours"),
+        minutes: document.getElementById("countdown-minutes"),
+        seconds: document.getElementById("countdown-seconds")
+      };
+
+      function updateCountdown() {
+        const now = Date.now();
+        let target;
+        let message;
+
+        if (now < startTime) {
+          target = startTime;
+          message = "Falta para comenzar las clases de 5.º de secundaria.";
+          countdown.dataset.phase = "before-start";
+        } else if (now < endTime) {
+          target = endTime;
+          message = "Tiempo restante para terminar las clases.";
+          countdown.dataset.phase = "in-session";
+        } else {
+          target = now;
+          message = "¡Meta alcanzada! Terminó nuestra etapa escolar 2027.";
+          countdown.dataset.phase = "finished";
+        }
+
+        if (status.textContent !== message) {
+          status.textContent = message;
+        }
+
+        const totalSeconds = Math.max(0, Math.floor((target - now) / 1000));
+        fields.days.textContent = String(Math.floor(totalSeconds / 86400));
+        fields.hours.textContent = String(Math.floor((totalSeconds % 86400) / 3600)).padStart(2, "0");
+        fields.minutes.textContent = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2, "0");
+        fields.seconds.textContent = String(totalSeconds % 60).padStart(2, "0");
+      }
+
+      updateCountdown();
+      window.setInterval(updateCountdown, 1000);
+    }());
+  </script>
 </body>
 </html>
