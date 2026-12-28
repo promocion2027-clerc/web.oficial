@@ -40,7 +40,9 @@ claro y fácil de navegar.
 - **CLERC Recuerdos:** aplicación independiente con galería filtrable de
   gráficos oficiales y calendario de fechas escolares confirmadas. También se
   puede instalar como aplicación web progresiva (PWA) en Android y escritorio,
-  con recursos disponibles sin conexión después de la primera carga.
+  con recursos disponibles sin conexión después de la primera carga. La versión
+  1.2.0 añade un APK Android descargable desde
+  [GitHub Releases](https://github.com/promocion2027-clerc/web.oficial/releases/tag/v1.2.0).
 - **Emblema de la promoción:** muestra el logo con la pantera y detalles
   dorados.
 - **Identidad institucional:** presenta el escudo de la institución.
@@ -96,6 +98,8 @@ movimiento; no requieren librerías externas.
     ├── pwa.js
     ├── manifest.webmanifest
     ├── sw.js
+    ├── build-apk.bat
+    ├── android/
     ├── icons/
     │   ├── icon-192.png
     │   └── icon-512.png

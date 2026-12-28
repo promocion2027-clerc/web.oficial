@@ -3,6 +3,11 @@
   const installHelp = document.getElementById("install-help");
   const closeHelp = document.getElementById("close-install-help");
   const status = document.getElementById("pwa-status");
+  if (typeof window.ClercAndroid !== "undefined" || window.location.protocol === "file:") {
+    installButton.hidden = true;
+    return;
+  }
+
   let installPrompt = null;
 
   function isInstalled() {

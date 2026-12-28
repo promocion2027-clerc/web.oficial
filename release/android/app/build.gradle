@@ -1,0 +1,22 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "org.clerc.recuerdos"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "org.clerc.recuerdos"
+        minSdk 23
+        targetSdk 34
+        versionCode 12
+        versionName "1.2.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}

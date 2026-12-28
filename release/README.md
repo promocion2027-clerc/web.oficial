@@ -2,8 +2,8 @@
 
 Aplicación web estática de la promoción CLERC 2027. Reúne una galería de
 recursos visuales oficiales y un calendario con las fechas escolares
-confirmadas. La versión 1.1.0 también puede instalarse como aplicación web
-progresiva (PWA) en Android y escritorio.
+confirmadas. La versión 1.2.0 se instala como PWA desde el navegador e incluye
+un APK independiente para Android.
 
 ## Abrir la aplicación
 
@@ -34,6 +34,18 @@ gráficos oficiales quedan disponibles sin conexión. Cuando se publique una
 nueva versión, el navegador actualizará los archivos de la PWA al volver a
 conectarse.
 
+## Descargar el APK para Android
+
+Descarga `CLERC-Recuerdos-v1.2.0.apk` desde la
+[sección Releases de GitHub](https://github.com/promocion2027-clerc/web.oficial/releases/tag/v1.2.0),
+cópialo al dispositivo Android y ábrelo desde Archivos para instalarlo. Si el
+sistema lo solicita, permite la instalación desde esa aplicación.
+
+El APK contiene el visor, sus gráficos y el sitio oficial para funcionar sin
+conexión. No solicita permisos de Internet ni incluye funciones para administrar
+o publicar contenido. La fuente del contenedor Android está en `android/`;
+`build-apk.bat` prepara los recursos locales y compila el paquete.
+
 ## Contenido y actualización
 
 - `index.html`: estructura y contenido de la aplicación.
@@ -43,6 +55,8 @@ conectarse.
 - `pwa.js`: botón de instalación y registro del modo sin conexión.
 - `sw.js`: caché local de la aplicación y sus gráficos oficiales.
 - `icons/`: iconos de instalación de 192 y 512 píxeles.
+- `android/`: contenedor Android WebView y configuración para compilar el APK.
+- `build-apk.bat`: prepara los recursos y genera el APK firmado para pruebas.
 
 La galería inicial muestra gráficos oficiales, no fotografías de actividades.
 Para agregar recuerdos fotográficos, utiliza imágenes autorizadas, colócalas en
