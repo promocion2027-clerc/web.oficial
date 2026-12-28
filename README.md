@@ -37,6 +37,8 @@ claro y fácil de navegar.
 - **Estilo visual:** superficies translúcidas con desenfoque y reflejos suaves,
   bordes redondeados y acentos de luz inspirados en Material You y el cristal
   líquido, conservando la paleta original de CLERC.
+- **CLERC Recuerdos:** aplicación independiente con galería filtrable de
+  gráficos oficiales y calendario de fechas escolares confirmadas.
 - **Emblema de la promoción:** muestra el logo con la pantera y detalles
   dorados.
 - **Identidad institucional:** presenta el escudo de la institución.
@@ -74,17 +76,22 @@ movimiento; no requieren librerías externas.
 ├── .github/
 │   └── workflows/
 │       └── pages.yml
-└── assets/
-    └── images/
-        ├── .gitkeep
-        ├── cuenta-tiktok.webp
-        ├── logo-blanco.jpeg
-        ├── logo-ilustrativo.webp
-        ├── logo-institucional.especial.webp
-        ├── logo-institucional.webp
-        ├── logo-negro.jpeg
-        ├── promocion-2027.svg
-        └── quinto-secundaria.svg
+├── assets/
+│   └── images/
+│       ├── .gitkeep
+│       ├── cuenta-tiktok.webp
+│       ├── logo-blanco.jpeg
+│       ├── logo-ilustrativo.webp
+│       ├── logo-institucional.especial.webp
+│       ├── logo-institucional.webp
+│       ├── logo-negro.jpeg
+│       ├── promocion-2027.svg
+│       └── quinto-secundaria.svg
+└── release/
+    ├── index.html
+    ├── styles.css
+    ├── app.js
+    └── README.md
 ```
 
 `index.html` contiene la estructura, los estilos y el contenido de la página.
@@ -92,6 +99,19 @@ Los archivos de `assets/images/` son los recursos visuales utilizados o
 disponibles para futuras actualizaciones. `quinto-secundaria.svg` es el gráfico
 vectorial de la promoción. Las variantes de logo que no se muestran actualmente
 se conservan para poder elegirlas si el diseño cambia.
+
+## Aplicación CLERC Recuerdos
+
+La aplicación está separada del sitio principal en `release/` y se publica en
+[la ruta de GitHub Pages](https://promocion2027-clerc.github.io/web.oficial/release/).
+Su galería inicial usa gráficos oficiales y permite filtrarlos por categoría.
+El calendario contiene solamente el inicio de clases del 8 de marzo y el último
+día del 17 de diciembre de 2027; no se inventan actividades.
+
+La app es estática y no recibe fotos ni datos personales de visitantes. Para
+añadir contenido, revisa `release/README.md`: allí se explica cómo incorporar
+imágenes autorizadas y fechas confirmadas. Las versiones listas para descargar
+se publican en la [sección Releases de GitHub](https://github.com/promocion2027-clerc/web.oficial/releases).
 
 ## Cómo actualizar las imágenes
 
