@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="120" y1="100" x2="300" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffe16b"/>
+      <stop offset="1" stop-color="#d7a928"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="275" y1="134" x2="310" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f3c64e"/>
+      <stop offset="1" stop-color="#ef7f2d"/>
+    </linearGradient>
+  </defs>
+  <circle cx="210" cy="210" r="188" stroke="#d7a928" stroke-opacity=".4"/>
+  <circle cx="210" cy="210" r="171" stroke="#f3c64e" stroke-dasharray="2 10" stroke-linecap="round" stroke-opacity=".55"/>
+  <circle cx="210" cy="220" r="137" fill="#15130f" stroke="url(#gold)" stroke-width="2"/>
+  <circle cx="210" cy="220" r="124" stroke="#c7c9cc" stroke-opacity=".18"/>
+  <path d="M92 250c-13-21-19-46-17-72 17 10 29 28 32 48M84 215c-8-22-9-46-3-69 17 13 27 33 27 53M328 250c13-21 19-46 17-72-17 10-29 28-32 48m40-11c8-22 9-46 3-69-17 13-27 33-27 53" stroke="#d7a928" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <path d="m210 98 99 39-99 40-99-40 99-39Z" fill="url(#gold)" stroke="#ffe16b" stroke-width="2"/>
+  <path d="M151 151v29c34 23 84 23 118 0v-29l-59 24-59-24Z" fill="#272116" stroke="#d7a928" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M309 137v49" stroke="url(#orange)" stroke-linecap="round" stroke-width="4"/>
+  <circle cx="309" cy="190" r="5" fill="#ef7f2d"/>
+  <path d="m115 112 4 9 10 1-8 6 3 10-9-5-8 5 2-10-8-6 10-1 4-9Zm190 0 4 9 10 1-8 6 3 10-9-5-8 5 2-10-8-6 10-1 4-9Z" fill="#f3c64e"/>
+  <text x="210" y="249" fill="#ffe16b" font-family="system-ui, sans-serif" font-size="38" font-weight="750" letter-spacing="3" text-anchor="middle">CLERC</text>
+  <path d="M151 263h118" stroke="#d7a928" stroke-opacity=".7"/>
+  <text x="210" y="289" fill="#c7c9cc" font-family="system-ui, sans-serif" font-size="13" font-weight="650" letter-spacing="4" text-anchor="middle">PROMOCIÓN</text>
+  <text x="210" y="340" fill="#ef7f2d" font-family="system-ui, sans-serif" font-size="40" font-weight="750" letter-spacing="4" text-anchor="middle">2027</text>
+</svg>
